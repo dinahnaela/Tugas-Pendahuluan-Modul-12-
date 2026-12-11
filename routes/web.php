@@ -1,10 +1,10 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\MahasiswaController;
+use App\Http\Controllers\PegawaiController;
 
-Route::get('/', [MahasiswaController::class, 'index']);
+Route::get('/', [PegawaiController::class, 'index']);
 
-Route::post('/simpan', [MahasiswaController::class, 'simpan']);
+Route::get('/pegawai/tambah', [PegawaiController::class, 'createView']);
 
-Route::get('/hasil', [MahasiswaController::class, 'hasil']);
+Route::post('/pegawai/simpan', [PegawaiController::class, 'create']);
